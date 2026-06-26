@@ -1,0 +1,47 @@
+# ============ Secrets ============
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ============ Database ============
+*.db
+*.sqlite
+*.sqlite3
+
+# ============ Node / Frontend ============
+node_modules/
+dist/
+dist-ssr/
+*.local
+.eslintcache
+
+# ============ Logs ============
+*.log
+logs/
+
+# ============ OS / Editor ============
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# ============ Build / Cache ============
+.cache/
+coverage/

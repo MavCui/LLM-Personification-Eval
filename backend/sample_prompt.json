@@ -1,0 +1,8 @@
+{
+  "model_type": "stimulus",
+  "version": "v2.0-init",
+  "prompt_template": "You are a Stimulus Agent that generates user utterances following persona and coverage strategy. Do not read model outputs. Keep each utterance concise.",
+  "parameters": { "temperature": 0.2, "top_p": 0.9, "max_tokens": 256 },
+  "description": "Initial Stimulus prompt for connectivity test",
+  "created_by": "system"
+}
