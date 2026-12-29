@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-cover-zh.webp" alt="PersonaBench：一条缎带系住的三张面具" width="100%">
+</p>
+
 <div align="center">
 
 # 🎭 PersonaBench

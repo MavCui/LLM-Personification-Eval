@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-cover.webp" alt="PersonaBench: three masks tied with one ribbon" width="100%">
+</p>
+
 <div align="center">
 
 # 🎭 PersonaBench
