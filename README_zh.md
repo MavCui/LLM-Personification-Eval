@@ -118,7 +118,7 @@ AMI = 0.30·MA + 0.25·(AR·CM) + 0.10·(1−OR) + 0.05·(1−ER) + 0.20·UGS + 
 ### 1. 配置环境变量
 
 ```bash
-git clone https://github.com/ZhanlinCui/LLM-Personification-Eval.git
+git clone https://github.com/MavCui/LLM-Personification-Eval.git
 cd LLM-Personification-Eval
 cp .env.example backend/.env      # 然后填入你的 API Key
 ```
@@ -195,7 +195,7 @@ LLM-Personification-Eval/
 欢迎贡献——尤其是新的指标、模型供应商、人设与 UI 改进。
 
 ```bash
-git clone https://github.com/ZhanlinCui/LLM-Personification-Eval.git
+git clone https://github.com/MavCui/LLM-Personification-Eval.git
 cd LLM-Personification-Eval
 # 后端: pip install -r backend/requirements.txt
 # 前端: npm install --prefix frontend

@@ -119,7 +119,7 @@ Every AMI report includes the full computation breakdown and a confidence judgme
 ### 1. Configure environment
 
 ```bash
-git clone https://github.com/ZhanlinCui/LLM-Personification-Eval.git
+git clone https://github.com/MavCui/LLM-Personification-Eval.git
 cd LLM-Personification-Eval
 cp .env.example backend/.env      # then fill in your API key(s)
 ```
@@ -196,7 +196,7 @@ All runtime config is environment-driven (see [`.env.example`](.env.example)):
 Contributions are welcome — new metrics, providers, personas, and UI improvements especially.
 
 ```bash
-git clone https://github.com/ZhanlinCui/LLM-Personification-Eval.git
+git clone https://github.com/MavCui/LLM-Personification-Eval.git
 cd LLM-Personification-Eval
 # backend: pip install -r backend/requirements.txt
 # frontend: npm install --prefix frontend
